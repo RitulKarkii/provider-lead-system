@@ -1,36 +1,145 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Provider Lead System
 
-## Getting Started
+A web-based Provider Lead System built using **Next.js, MongoDB, Mongoose, and Bootstrap**. The application allows customers to submit service requests and provides an admin dashboard to monitor providers, services, and submitted requests.
 
-First, run the development server:
+## Live Demo
+
+https://provider-lead-system-22-artwr5ofj-ritulkarkii.vercel.app/
+
+## GitHub Repository
+
+https://github.com/RitulKarkii/provider-lead-system-22
+
+## Technologies Used
+
+- Next.js 16
+- React
+- MongoDB Atlas
+- Mongoose
+- JavaScript
+- Bootstrap
+- Vercel
+
+## Features Implemented
+
+### 1. Provider Management
+- Stores provider information in MongoDB.
+- Currently contains 8 providers.
+
+### 2. Service Management
+- Stores available services in MongoDB.
+- Currently contains 3 services.
+
+### 3. Customer Service Request
+- Customer can enter their name, mobile number, city, service and description.
+- Submits requests through an API.
+- Saves submitted requests in MongoDB.
+
+### 4. Admin Dashboard
+- Displays total providers.
+- Displays total services.
+- Displays total customer requests.
+- Shows the latest five service requests.
+
+### 5. Database Integration
+- MongoDB Atlas integration using Mongoose.
+- Reusable database connection.
+- API-based data retrieval and storage.
+
+## Project Structure
+
+```text
+provider-lead-system/
+│
+├── app/
+│   ├── api/
+│   │   ├── dashboard/
+│   │   │   └── route.js
+│   │   ├── requests/
+│   │   │   └── route.js
+│   │   └── test-db/
+│   │       └── route.js
+│   │
+│   ├── dashboard/
+│   │   └── page.js
+│   │
+│   ├── request-service/
+│   │   └── page.js
+│   │
+│   ├── page.js
+│   └── layout.js
+│
+├── lib/
+│   └── mongodb.js
+│
+├── models/
+│   ├── Provider.js
+│   ├── Service.js
+│   └── Request.js
+│
+├── public/
+├── .env.local
+├── package.json
+└── README.md
+```
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/RitulKarkii/provider-lead-system-22.git
+```
+
+### 2. Open the project
+
+```bash
+cd provider-lead-system-22
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure environment variables
+
+Create a `.env.local` file in the project root:
+
+```env
+MONGODB_URI=your_mongodb_connection_string
+```
+
+Replace the value with your MongoDB Atlas connection string.
+
+### 5. Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available Pages
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Page | URL |
+|---|---|
+| Admin Dashboard | `/dashboard` |
+| Request Service | `/request-service` |
 
-## Learn More
+The homepage redirects to the dashboard.
 
-To learn more about Next.js, take a look at the following resources:
+## Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The application is deployed using Vercel.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+MongoDB connection credentials are configured through Vercel Environment Variables.
 
-## Deploy on Vercel
+## Author
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Ritul Karki**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+GitHub: https://github.com/RitulKarkii
+
+LinkedIn: https://linkedin.com/in/ritul-karki
